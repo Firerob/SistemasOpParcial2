@@ -1,0 +1,13 @@
+A pA 60
+A pB 20
+A pC 90
+L pB
+A pD 15
+A pE 25
+L pA
+A pF 50
+M
+A pG 35
+L pC
+A pH 80
+M

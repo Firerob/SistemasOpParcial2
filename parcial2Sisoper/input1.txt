@@ -1,0 +1,9 @@
+A P1 10
+A P2 25
+A P3 15
+M
+L P2
+M
+L P1
+L P3
+M

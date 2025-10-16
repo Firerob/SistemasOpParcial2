@@ -1,0 +1,10 @@
+A X 40
+A Y 30
+L Z
+L X
+L X
+A Z 70
+M
+A W 30
+A V 10
+M
